@@ -1,0 +1,65 @@
+body
+{
+   font-family: inherit;
+   margin: 0;
+   background-color: yellow;
+   }
+   *, *:before, *:after {
+      box-sizing: inherit;
+      box-sizing: border-box;
+   } 
+.nav
+{
+   background-color: black;
+   width: 100%;
+   padding: 5px;
+
+}
+
+li
+{
+   display: inline;
+   padding: 10px;
+}
+a{
+   text-decoration: none;
+   color: white;
+}
+a:hover{
+   color: blue;
+}
+
+
+.column{
+   float: left;
+   width: 50%;
+   margin-bottom: 2px;
+   padding: 2px;
+}
+
+.card
+{
+   box-shadow: 0 5px 8px 0;
+   margin: 5px;
+}
+
+.about-section{
+   padding: 5px;
+   text-align: center;
+   color: palegreen;
+}
+.container
+{
+   padding: 0 5px;
+}
+
+.container::after, .row::after{
+   content: "";
+   clear: both;
+   display: table;
+}
+
+.title
+{
+   color:yellow;
+}

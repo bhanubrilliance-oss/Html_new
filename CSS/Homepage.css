@@ -1,0 +1,51 @@
+.menu{
+	display: flex;
+	background-color: yellow;
+	padding: 10px;
+	font-size: 20px;
+}
+
+.menu a{
+	padding: 10px;
+}
+
+.para{
+
+	font-size: 30px;
+	font-weight: bold;
+	padding: 10px;
+}
+.banner{
+	position: relative;
+	width:  1520px;
+	height: 300px;
+	background-image: url("images/6.jpg");
+	background-size: 100% 100%;
+	color: white;
+	text-align: center;
+	line-height: 300px;
+}
+
+.image2{
+	float: left;
+	width: 60%;
+	height: 300px; 
+	padding: 20px;   
+}
+.para2{
+	float: right;
+	padding: 20px;
+	width: 70px;
+    background-color: #f1f1f1;
+    height: 175px;	
+    padding-left: 20px;
+}
+img{
+	width: 410px;
+}
+.footer{
+	text-align: center;
+	color: white;
+	background-color: red;
+	padding: 20px;
+}
